@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GeForce Infinity</string>
+    <string name="app_tagline">Cloud Gaming Client</string>
+    <string name="cd_open_sidebar">Open GeForce Infinity sidebar</string>
+    <string name="cd_close_sidebar">Close sidebar</string>
+    <string name="cd_reload_gfn">Reload GeForce NOW</string>
+    <string name="cd_toggle_fullscreen">Toggle fullscreen mode</string>
+    <string name="cd_mute_audio">Toggle audio mute</string>
+    <string name="cd_app_logo">GeForce Infinity emblem</string>
+    <string name="cd_pip_mode">Enter Picture-in-Picture mode</string>
+    <string name="sidebar_title">GEFORCE INFINITY</string>
+    <string name="sidebar_subtitle">Android Native Port</string>
+    <string name="tab_stream">Stream</string>
+    <string name="tab_recorder">Recorder</string>
+    <string name="tab_recordings">Recordings</string>
+    <string name="tab_appearance">Theme</string>
+    <string name="tab_automation">Alerts</string>
+    <string name="tab_system">System</string>
+    <string name="notification_channel_rig_id">gfn_rig_alerts</string>
+    <string name="notification_channel_rig_name">Rig &amp; Session Alerts</string>
+    <string name="notification_channel_rig_desc">Notifies when your GeForce NOW gaming rig is ready or when an inactivity warning is detected.</string>
+    <string name="notification_channel_rec_id">gfn_screen_recorder</string>
+    <string name="notification_channel_rec_name">Screen Recording</string>
+    <string name="notification_channel_rec_desc">Displays active GeForce Infinity screen recording status and pause/stop controls.</string>
+    <string name="notification_rig_ready_title">Your GeForce NOW Rig is Ready</string>
+    <string name="notification_rig_ready_body">Tap to jump right back into your cloud gaming session.</string>
+    <string name="notification_afk_title">Inactivity Warning</string>
+    <string name="notification_afk_body">Your GeForce NOW session may disconnect soon due to inactivity. Tap to return.</string>
+    <string name="notification_test_title">GeForce Infinity Alerts Active</string>
+    <string name="notification_test_body">Rig-ready and AFK notifications are configured and working on this device.</string>
+    <string name="error_network_title">Connection Lost</string>
+    <string name="error_network_subtitle">Unable to reach play.geforcenow.com. Check your Wi-Fi or mobile connection and retry.</string>
+    <string name="action_retry">Retry Connection</string>
+    <string name="action_open_sidebar">Open Settings Sidebar</string>
+    <string name="action_reload_stream">Apply &amp; Reload GFN</string>
+    <string name="action_start_recording">START RECORDING</string>
+    <string name="action_pause_recording">PAUSE RECORDING</string>
+    <string name="action_resume_recording">RESUME RECORDING</string>
+    <string name="action_stop_recording">STOP RECORDING</string>
+</resources>

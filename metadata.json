@@ -1,0 +1,6 @@
+{
+  "name": "GeForce Infinity",
+  "description": "Native Android port of GeForce Infinity for GeForce NOW cloud gaming with a SteamOS-style sidebar, resolution and FPS overrides, custom User-Agent selection, themes, notifications, and controller support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
